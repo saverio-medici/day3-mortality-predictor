@@ -1,6 +1,6 @@
 # Day-3 Mortality Predictor
 
-**Disclaimer:** This is an educational/portfolio project, **not a clinical tool**. It has not been validated for real-world medical use and must not be used to inform actual patient care or diagnosis. See [A note of caution](#a-note-of-caution) below.
+**Disclaimer:** This is an educational/portfolio project. See [A note of caution](#a-note-of-caution) below.
 
 Predicting **in-hospital mortality** for seriously ill patients from clinical data measured on **day 3** of the hospital stay, using the [SUPPORT2](https://archive.ics.uci.edu/dataset/880/support2) dataset (9,105 patients, UCI Machine Learning Repository).
 
