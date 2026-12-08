@@ -110,6 +110,8 @@ This is a **learning project, not a clinical tool**. The model is trained on a 1
 
 SUPPORT2, UCI Machine Learning Repository (id 880), created by Frank Harrell (Vanderbilt University Department of Biostatistics). DOI [10.3886/ICPSR02957.v2](https://doi.org/10.3886/ICPSR02957.v2). See [`docs/dataset.md`](docs/dataset.md) for the schema of the extract used here.
 
+<sub><strong>Preprocessing exercise.</strong> I used a 25-column extract to keep the project focused, and deliberately made preprocessing harder by replacing some recorded sex values with <code>unknown</code> and masking some bilirubin and pH measurements. Missing values in this extract therefore include both original gaps and changes made for this exercise.</sub>
+
 ## License
 
 [MIT](LICENSE)
